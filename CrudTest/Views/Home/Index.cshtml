@@ -1,0 +1,68 @@
+﻿@{
+    ViewData["Title"] = "Inicio";
+}
+
+<div class="container py-4">
+    <div class="p-4 p-md-5 mb-4 rounded bg-light border">
+        <h1 class="display-6 fw-semibold">CRUD Demo - Mini Tienda</h1>
+        <p class="lead mb-0">
+            Administra catálogos (Categorías/Productos) y ventas (Órdenes/Detalle).
+        </p>
+    </div>
+
+    <div class="row g-3">
+        <div class="col-md-6 col-lg-3">
+            <div class="card h-100 shadow-sm">
+                <div class="card-body">
+                    <h5 class="card-title">Categorías</h5>
+                    <p class="card-text text-muted">Crear y gestionar categorías.</p>
+                    <a class="btn btn-outline-primary w-100" asp-controller="Categorias" asp-action="Index">
+                        Ir a Categorías
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-6 col-lg-3">
+            <div class="card h-100 shadow-sm">
+                <div class="card-body">
+                    <h5 class="card-title">Productos</h5>
+                    <p class="card-text text-muted">Productos con precio, stock y categoría.</p>
+                    <a class="btn btn-outline-primary w-100" asp-controller="Productoes" asp-action="Index">
+                        Ir a Productos
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-6 col-lg-3">
+            <div class="card h-100 shadow-sm">
+                <div class="card-body">
+                    <h5 class="card-title">Órdenes</h5>
+                    <p class="card-text text-muted">Encabezado de venta: cliente, fecha, estado.</p>
+                    <a class="btn btn-outline-primary w-100" asp-controller="Ordens" asp-action="Index">
+                        Ir a Órdenes
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-6 col-lg-3">
+            <div class="card h-100 shadow-sm">
+                <div class="card-body">
+                    <h5 class="card-title">Detalle de Orden</h5>
+                    <p class="card-text text-muted">Items: producto, cantidad, precio unitario.</p>
+                    <a class="btn btn-outline-primary w-100" asp-controller="OrdenItems" asp-action="Index">
+                        Ir a Detalle
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="mt-4 text-muted">
+        <small>
+            Tip: crea primero Categorías → Productos → Órdenes → Detalle de Orden.
+        </small>
+    </div>
+</div>
